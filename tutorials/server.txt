@@ -1,0 +1,11 @@
+mkdir server
+cd code server/
+
+npm init -y
+
+npm i express dotenv
+npm i -D typescript tsx @types/express @types/node
+
+npx tsc --init
+
+npm run dev
